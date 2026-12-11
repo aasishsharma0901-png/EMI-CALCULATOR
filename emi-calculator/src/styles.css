@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f3f5f9;
+  color: #1c2434;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px 24px;
+  box-shadow: 0 6px 24px rgba(20, 30, 60, 0.08);
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 1.4rem;
+}
+
+.subtitle {
+  margin: 0 0 22px;
+  color: #6b7488;
+  font-size: 0.92rem;
+}
+
+.field {
+  margin-bottom: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #d5dae5;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+}
+
+input:focus {
+  border-color: #2f5bea;
+  box-shadow: 0 0 0 3px rgba(47, 91, 234, 0.15);
+}
+
+input[aria-invalid="true"] {
+  border-color: #d93a3a;
+}
+
+.error {
+  min-height: 1.2em;
+  margin: 4px 0 8px;
+  font-size: 0.8rem;
+  color: #d93a3a;
+}
+
+.tenure-row {
+  display: flex;
+  gap: 10px;
+}
+
+.toggle {
+  display: flex;
+  flex-shrink: 0;
+  border: 1.5px solid #d5dae5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toggle button {
+  padding: 0 14px;
+  border: none;
+  background: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #4a5368;
+}
+
+.toggle button.active {
+  background: #2f5bea;
+  color: #fff;
+}
+
+.result {
+  margin-top: 10px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #f6f8fd;
+}
+
+.emi {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.emi .label {
+  font-size: 0.82rem;
+  color: #6b7488;
+}
+
+.emi .value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #2f5bea;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 0;
+  font-size: 0.93rem;
+  border-top: 1px solid #e3e7f1;
+}
+
+.bar {
+  height: 10px;
+  margin-top: 14px;
+  border-radius: 6px;
+  background: #f0a43a;
+  overflow: hidden;
+}
+
+.bar-principal {
+  height: 100%;
+  background: #2f5bea;
+  transition: width 0.25s ease;
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: #6b7488;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 5px;
+  border-radius: 50%;
+}
+
+.dot.principal { background: #2f5bea; }
+.dot.interest { background: #f0a43a; }
+
+.placeholder {
+  margin: 0;
+  text-align: center;
+  color: #6b7488;
+  font-size: 0.9rem;
+}
